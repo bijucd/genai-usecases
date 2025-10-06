@@ -1,0 +1,56 @@
+.venv/
+venv/
+ENV/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Virtual envs
+.venv/
+env/
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Python cache and tooling
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated data / embeddings
+embeddings_data/
+data/embeddings.json
+
+# Machine-specific
+local_settings.py
+
+# Node
+node_modules/
+
+# Packages
+*.apk
+*.deb
+
+# Misc
+*.sqlite3
+*.db
